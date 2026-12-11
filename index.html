@@ -103,18 +103,18 @@ footer ul{list-style:none;padding:0;margin:1.5rem 0 0;display:flex;gap:1.5rem;fl
 <dialog id="dlg" aria-labelledby="dt">
   <button class="close" type="button" id="closeBtn">Close</button>
   <div class="art" id="dart"></div>
-  <div class="body"><h2 id="dt"></h2><p id="dm" class="hint" style="margin:0 0 .75rem"></p><p id="dd" style="margin:0"></p><p id="dh" class="hint"></p><button type="button" class="rm" id="rmBtn" hidden>Remove this work</button></div>
+  <div class="body"><h2 id="dt"></h2><p id="dm" class="hint" style="margin:0 0 .75rem"></p><p id="dd" style="margin:0"></p><p id="dh" class="hint"></p><button type="button" class="rm" id="rmBtn" hidden="">Remove this work</button></div>
 </dialog>
 
-<button type="button" id="addBtn" class="addbtn" hidden aria-label="Add new work">+</button>
+<button type="button" id="addBtn" class="addbtn" hidden="" aria-label="Add new work">+</button>
 <dialog id="addDlg" aria-labelledby="at">
   <form id="addForm" class="body">
     <h2 id="at">Add new work</h2>
-    <label>Title<input name="title" required maxlength="80"></label>
+    <label>Title<input name="title" required="" maxlength="80"></label>
     <label>Type<select name="kind"><option value="design">Graphic design</option><option value="video">Video</option></select></label>
     <label>Short label, for example “Poster design”<input name="tag" maxlength="60"></label>
     <label>Description<textarea name="desc" rows="3" maxlength="400"></textarea></label>
-    <label id="vidRow" hidden>Video link (YouTube or Vimeo)<input name="video" type="url" placeholder="https://"></label>
+    <label id="vidRow" hidden="">Video link (YouTube or Vimeo)<input name="video" type="url" placeholder="https://"></label>
     <label>Cover image<input name="img" type="file" accept="image/*"></label>
     <p class="hint" id="addStatus" role="status"></p>
     <div class="row"><button type="button" id="addCancel">Cancel</button><button type="submit" class="btn">Save</button></div>
@@ -142,22 +142,17 @@ var SRC="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
    The newest work should go at the top of the list.
    ============================================================ */
 var WORK = [
-  /*
-  {
-    title: "My first poster",
-    kind: "design",
-    tag: "Poster design",
-    desc: "A short description of the piece.",
-    img: "images/poster1.jpg"
-  },
-  {
-    title: "My first video",
-    kind: "video",
-    tag: "Video, 30 seconds",
-    desc: "A short description of the video.",
-    video: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
-  },
-  */
+ {
+  "title": "#01",
+  "kind": "design",
+  "tag": "",
+  "desc": "",
+  "c": [
+   "#2B4EFF",
+   "#FFD23F"
+  ],
+  "img": "work-mxi9scil.jpg"
+ }
 ];
 /* ===================== end of the list ===================== */
 
