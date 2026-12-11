@@ -25,8 +25,13 @@ header.top{display:flex;justify-content:space-between;align-items:center;padding
 header.top b{font:700 1.1rem "Bricolage Grotesque",sans-serif}
 header.top a{text-decoration:none;font-weight:500;border-bottom:2px solid var(--accent)}
 
-.hero{padding:3rem 0 2rem}
-.hero p{max-width:46ch;color:var(--muted);margin:0 0 1.5rem}
+.hero{padding:1rem 0 2rem}
+.herocard{background:#11162A;border-radius:14px;overflow:hidden;margin-bottom:2rem}
+.herocard img{display:block;width:100%;height:auto}
+.herotext{padding:1.75rem clamp(1.25rem,5vw,3rem) 2.25rem}
+.hero .herotext p{max-width:46ch;color:#ECEEF4;font-size:1.15rem;margin:0 0 .9rem}
+.hero .herotext p:last-child{margin:0}
+.herotext strong{color:#C4B5FD}
 .switch{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:baseline}
 .switch button{font:800 clamp(3.5rem,15vw,10rem)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;background:none;border:0;padding:0;color:var(--ink);opacity:.28;cursor:pointer;transition:opacity .2s}
 .switch button:hover{opacity:.6}
@@ -76,8 +81,13 @@ footer ul{list-style:none;padding:0;margin:1.5rem 0 0;display:flex;gap:1.5rem;fl
   <header class="top"><b>Imene Hamed</b><a href="#contact">Get in touch</a></header>
 
   <section class="hero" aria-label="Introduction">
-    <p>Hi, I’m Imene, a creative enthusiast passionate about video editing and graphic design. I love transforming ideas into compelling visual experiences through creativity, storytelling, and attention to detail.</p>
-    <p><strong>Create. Design. Edit. Inspire.</strong></p>
+    <div class="herocard">
+      <img src="banner.jpg" alt="Create, Code, Innovate: video editing, graphic design, computer science" width="1095" height="276">
+      <div class="herotext">
+        <p>Hi, I’m Imene, a creative enthusiast passionate about video editing and graphic design. I love transforming ideas into compelling visual experiences through creativity, storytelling, and attention to detail.</p>
+        <p><strong>Create. Design. Edit. Inspire.</strong></p>
+      </div>
+    </div>
     <div class="switch" role="group" aria-label="Filter work">
       <button type="button" data-f="design" aria-pressed="false">Stills</button>
       <button type="button" data-f="video" aria-pressed="false">Motion</button>
